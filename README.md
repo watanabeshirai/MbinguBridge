@@ -1,204 +1,191 @@
-<p align="center">
-  <img src="assets/logo.png" width="170">
-</p>
+# 🌌 MbinguBridge
 
-<h1 align="center">
-🌌 MbinguBridge
-</h1>
+**One Dashboard. Every Cloud.**
 
-<p align="center">
-<b>One Dashboard. Every Cloud.</b>
-</p>
-
-<p align="center">
-
-![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Web-blue?style=for-the-badge)
-![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-MVP-purple?style=for-the-badge)
-
-</p>
+[![Status](https://img.shields.io/badge/Status-Live-success?style=for-the-badge)](https://www.mbingubridge.com)
+[![Platform](https://img.shields.io/badge/Platform-Web_App-blue?style=for-the-badge)](https://www.mbingubridge.com)
+[![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)]
 
 ---
 
 > **Manage every cloud storage provider from one intelligent workspace.**
 
-MbinguBridge is a cloud interoperability platform that lets individuals, teams, and businesses connect multiple cloud storage providers into one unified dashboard.
+MbinguBridge is a cloud interoperability platform that connects your cloud storage accounts — Google Drive, Dropbox, OneDrive, Box, MEGA, pCloud, MediaFire, TeraBox, SFTP, FTP and more — into a single unified dashboard.
 
-Instead of jumping between Google Drive, Dropbox, OneDrive, FTP, SFTP, MEGA, Box, WebDAV and other providers...
+Instead of juggling separate apps, separate logins and separate tools, MbinguBridge brings everything together: browsing, searching, transferring, syncing and sharing files across every provider from one place.
 
-...MbinguBridge brings everything together.
-
----
-
-# ✨ What You Can Do
-
-🗂 Browse every connected cloud
-
-🔍 Search across all providers instantly
-
-📂 Create folders
-
-📋 Copy files between providers
-
-🚚 Move files between providers
-
-⬇ Download files
-
-⬆ Upload files
-
-🔄 Synchronize folders
-
-⚡ Automate repetitive workflows
-
-📊 View storage analytics
-
-🧹 Organize cloud storage automatically
-
-🔔 Monitor transfers in real-time
+**🌐 Live at [mbingubridge.com](https://www.mbingubridge.com)**
 
 ---
 
-# 🌍 Supported Providers
+## ✨ What You Can Do
 
-| Storage | Status |
+- 🗂 **Unified Explorer** — browse every connected cloud from a single file manager, with folders, previews and bulk actions
+- ☁️ **Cloud-to-cloud transfers** — move or copy files directly between providers, server-side, without downloading to your device first
+- 🔍 **Universal search** — one index across all connected accounts, with filters for file type, size and date
+- 🔄 **Scheduled sync & automation** — recurring sync rules between providers with per-run history
+- 🔗 **Share links** — generate public links to files, with optional password protection
+- 👁 **Rich previews** — view PDFs, Word documents, spreadsheets, slide decks, images and code files right in the browser
+- 📝 **In-browser editing** — a built-in code editor and document tools for quick changes
+- 🔁 **File conversions** — convert documents between common formats
+- 🧹 **Duplicate detection** — hash-based scanning to find duplicate files across providers
+- 📊 **Analytics & activity** — storage usage, transfer stats and a full audit trail
+- 👥 **Team workspaces** — shared spaces with member roles and permissions
+- 📺 **YouTube publishing** — upload and manage videos without leaving the dashboard
+- 🔔 **Notifications** — stay informed about transfers, sync runs and account activity
+
+---
+
+## 🌍 Supported Providers
+
+| Provider | Status |
 |----------|--------|
-| Google Drive | ✅ |
-| Dropbox | ✅ |
-| Box | ✅ |
-| FTP | ✅ |
-| SFTP | ✅ |
-| OneDrive | 🚧 |
-| MEGA | 🚧 |
-| WebDAV | 🚧 |
-| Amazon S3 | 🚧 |
+| Google Drive | ✅ Available |
+| Google services (Gmail, Photos, Contacts, Docs, Sheets, Slides) | ✅ Available |
+| Dropbox | ✅ Available |
+| OneDrive | ✅ Available |
+| Box | ✅ Available |
+| pCloud | ✅ Available |
+| MEGA | ✅ Available |
+| MediaFire | ✅ Available |
+| TeraBox | ✅ Available |
+| SFTP | ✅ Available |
+| FTP | ✅ Available |
+| YouTube | ✅ Available |
+| AWS S3 | 🚧 Coming soon |
+| Cloudflare R2 | 🚧 Coming soon |
+| Backblaze B2 | 🚧 Coming soon |
+| WebDAV / NAS | 🚧 Coming soon |
 
 ---
 
-# 🖼 Screenshots
+## 💳 Plans & Pricing
 
-<p align="center">
+Simple, transparent pricing with a permanent free tier. [Full details on the pricing page →](https://www.mbingubridge.com/pricing)
 
-<img src="assets/screenshots/dashboard.png">
+| | **Free** | **Pro** |
+|---|:---:|:---:|
+| Price | $0 / month | $12.99 / month |
+| Connected sources | 2 | Unlimited |
+| Monthly transfer volume | 5 GB | 500 GB |
+| Max single file size | 250 MB | 50 GB |
+| Search | Basic | Advanced + filters |
+| Scheduled sync & automation | — | ✅ |
+| File conversions | 5 / month | 250 / month |
+| Team workspaces | — | ✅ |
 
-<br><br>
-
-<img src="assets/screenshots/analytics.png">
-
-</p>
-
----
-
-# 🚀 Product Status
-
-| Feature | Status |
-|----------|--------|
-| MVP | ✅ Complete |
-| Active Development | ✅ |
-| Public Beta | 🚧 |
-| Commercial Launch | 🚧 |
+- Monthly billing only — no contracts, cancel anytime
+- Checkout via **PayPal** (balance or card) or **M-Pesa**
+- Work that would exceed a plan limit is refused before it starts — no surprise overage bills
 
 ---
 
-# 🛣 Public Roadmap
+## 🔒 Security & Privacy
 
-## Current
-
-- ✅ Working MVP
-- ✅ Cross-cloud transfers
-- ✅ Unified Explorer
-- ✅ Search
-- ✅ Analytics
-
-## Next
-
-- Smart Sync Templates
-
-- AI File Organization
-
-- Team Workspaces
-
-- Mobile App
-
-- Enterprise Administration
-
-- Public Integrations
+- 🔐 **Encrypted credentials** — provider secrets are encrypted before storage and only decrypted inside secure server-side connections
+- 🛡 **Two-factor authentication** — secure sign-in with authenticator-app codes and Telegram verification
+- 🔑 **Password-protected share links** — control who can open shared files
+- 👤 **Role-based access** — team workspaces support Owner, Admin, Editor and Viewer roles
+- 🧾 **Audit trail** — account activity is logged so you can review what happened
 
 ---
 
-# 📢 Community
+## 🛣 Product Roadmap
 
-Have an idea?
+### ✅ Shipped
 
-Found a bug?
+- Unified file explorer
+- Cross-provider cloud-to-cloud transfers
+- Universal search & index
+- Scheduled sync rules
+- Billing & enforced plan limits
+- Team workspaces
+- Two-factor authentication
+- Analytics & activity
 
-Need a feature?
+### 🚧 In progress
 
-Use GitHub Issues or Discussions.
+- Cloud hygiene automation (automated cleanup rules)
+- Transfer performance improvements
+- Mobile experience
+- Extended share-link controls (expiry, download caps)
 
-We'd love to hear from you.
+### 🔮 Planned
+
+- Public developer API & SDKs
+- Native iOS & Android apps
+- Enterprise security suite (SSO, audit export)
+- AI-powered organisation & semantic search
+- Predictive transfer scheduling
+
+📋 *See the full roadmap at [mbingubridge.com/roadmap](https://www.mbingubridge.com/roadmap)*
 
 ---
 
-# 🔒 About This Repository
+## 📚 Learn More
+
+| Resource | Link |
+|----------|------|
+| Website | [mbingubridge.com](https://www.mbingubridge.com) |
+| Features | [mbingubridge.com/features](https://www.mbingubridge.com/features) |
+| Pricing | [mbingubridge.com/pricing](https://www.mbingubridge.com/pricing) |
+| Documentation | [mbingubridge.com/docs](https://www.mbingubridge.com/docs) |
+| Roadmap | [mbingubridge.com/roadmap](https://www.mbingubridge.com/roadmap) |
+| Status | [mbingubridge.com/status](https://www.mbingubridge.com/status) |
+| Blog | [mbingubridge.com/blog](https://www.mbingubridge.com/blog) |
+
+---
+
+## 📢 Community
+
+Have an idea? Found a bug? Need a feature?
+
+Use [GitHub Issues](https://github.com/watanabeshirai/MbinguBridge/issues) or [Discussions](https://github.com/watanabeshirai/MbinguBridge/discussions) — we'd love to hear from you.
+
+You can also contribute by:
+
+- ⭐ Starring the repository
+- 🐞 Reporting bugs
+- 💡 Suggesting features
+- 📚 Improving documentation
+- 🗣 Joining discussions
+
+---
+
+## 🔒 About This Repository
 
 This repository **does not contain the MbinguBridge source code.**
 
 It exists to provide:
 
-- Documentation
-
-- Public Roadmap
-
-- Release Notes
-
-- Issue Tracking
-
-- Discussions
-
-- Community Support
+- 📖 Documentation
+- 🛣 Public roadmap
+- 📝 Release notes
+- 🐛 Issue tracking
+- 💬 Discussions
+- 🤝 Community support
 
 MbinguBridge is proprietary software.
 
 ---
 
-# ❤️ Contributing
-
-Although the application itself is closed-source, you can still contribute by:
-
-⭐ Starring the repository
-
-🐞 Reporting bugs
-
-💡 Suggesting features
-
-📚 Improving documentation
-
-🗣 Joining discussions
-
----
-
-# 📊 Current Stage
+## 📊 Current Stage
 
 ```text
-✔ MVP Complete
+✔ Live product
 
-✔ Internal Testing
+✔ Free & Pro plans
 
-✔ Investor Outreach
+✔ Active development
 
-🔄 Pilot Customer Acquisition
-
-🚀 Commercial Launch
+🚀 Growing the user base
 ```
 
 ---
 
-# 📞 Contact
+## 📞 Contact
 
-Founder
-
-**Yussuf Hassan**
+**Founder — Yussuf Hassan**
 
 📧 yussufh36@gmail.com
 
