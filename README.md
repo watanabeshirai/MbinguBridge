@@ -47,11 +47,11 @@ Instead of juggling separate apps, separate logins and separate tools, MbinguBri
 | Box | ✅ Available |
 | pCloud | ✅ Available |
 | MEGA | ✅ Available |
-| MediaFire | ✅ Available |
-| TeraBox | ✅ Available |
+| MediaFire | ❌ Unavailable |
 | SFTP | ✅ Available |
 | FTP | ✅ Available |
 | YouTube | ✅ Available |
+| TeraBox | 🚧 Coming soon |
 | AWS S3 | 🚧 Coming soon |
 | Cloudflare R2 | 🚧 Coming soon |
 | Backblaze B2 | 🚧 Coming soon |
@@ -187,9 +187,7 @@ MbinguBridge is proprietary software.
 
 **Founder — Yussuf Hassan**
 
-📧 yussufh36@gmail.com
-
-📱 +254 793 713 916
+📧 yussuf.salmin@mbingubridge.com
 
 ---
 
